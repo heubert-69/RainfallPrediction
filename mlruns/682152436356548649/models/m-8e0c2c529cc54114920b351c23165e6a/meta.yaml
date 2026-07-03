@@ -1,0 +1,10 @@
+artifact_location: file:///home/voltsy/Projects/RainfallPrediction/mlruns/682152436356548649/models/m-8e0c2c529cc54114920b351c23165e6a/artifacts
+creation_timestamp: 1783028164591
+experiment_id: '682152436356548649'
+last_updated_timestamp: 1783028287027
+model_id: m-8e0c2c529cc54114920b351c23165e6a
+model_type: null
+name: model
+source_run_id: 10e0ea7ffccd4777988031428520ad6a
+status: 2
+status_message: null

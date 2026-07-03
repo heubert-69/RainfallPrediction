@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/RainfallPrediction/mlruns/682152436356548649/f9e1e1b90b554cedb8b9fbff6093fac0/artifacts
+end_time: 1783035139711
+entry_point_name: ''
+experiment_id: '682152436356548649'
+lifecycle_stage: active
+run_id: f9e1e1b90b554cedb8b9fbff6093fac0
+run_name: XGBoostClassifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783028287047
+status: 3
+tags: []
+user_id: voltsy

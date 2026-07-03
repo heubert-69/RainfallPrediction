@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/RainfallPrediction/mlruns/682152436356548649/11adf8829bc342d48354336a951d3903/artifacts
+end_time: 1782931079171
+entry_point_name: ''
+experiment_id: '682152436356548649'
+lifecycle_stage: active
+run_id: 11adf8829bc342d48354336a951d3903
+run_name: RandomForestClassifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1782924400346
+status: 4
+tags: []
+user_id: voltsy

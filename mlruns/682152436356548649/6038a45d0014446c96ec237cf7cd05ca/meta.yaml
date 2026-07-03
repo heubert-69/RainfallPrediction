@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/RainfallPrediction/mlruns/682152436356548649/6038a45d0014446c96ec237cf7cd05ca/artifacts
+end_time: 1783092581687
+entry_point_name: ''
+experiment_id: '682152436356548649'
+lifecycle_stage: active
+run_id: 6038a45d0014446c96ec237cf7cd05ca
+run_name: LGBMClassifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783035139723
+status: 4
+tags: []
+user_id: voltsy

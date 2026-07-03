@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/RainfallPrediction/mlruns/682152436356548649/de828e67ab2a4f3c974771813f207e5d/artifacts
+end_time: 1783021878121
+entry_point_name: ''
+experiment_id: '682152436356548649'
+lifecycle_stage: active
+run_id: de828e67ab2a4f3c974771813f207e5d
+run_name: ExtraTreesClassifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783018769385
+status: 3
+tags: []
+user_id: voltsy

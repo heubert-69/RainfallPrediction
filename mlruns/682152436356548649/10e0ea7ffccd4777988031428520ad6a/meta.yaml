@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/RainfallPrediction/mlruns/682152436356548649/10e0ea7ffccd4777988031428520ad6a/artifacts
+end_time: 1783028287036
+entry_point_name: ''
+experiment_id: '682152436356548649'
+lifecycle_stage: active
+run_id: 10e0ea7ffccd4777988031428520ad6a
+run_name: AdaBoostClassifier
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783021878235
+status: 3
+tags: []
+user_id: voltsy
